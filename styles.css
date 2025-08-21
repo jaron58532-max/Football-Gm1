@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0b162a;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+button {
+  display: block;
+  margin: 10px auto;
+  padding: 12px 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+#commentary {
+  margin: 20px;
+  padding: 10px;
+  background: #222;
+  border-radius: 8px;
+  text-align: left;
+  max-height: 300px;
+  overflow-y: auto;
+}
